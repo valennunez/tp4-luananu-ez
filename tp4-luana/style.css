@@ -1,0 +1,86 @@
+/* ===== ESTILOS GENERALES ===== */
+:root{
+--color-claro:#c7d6f7;
+--color-primario: #5b5bd6;
+--color-texto: #151616;
+--color-fondo:#a9bae0;
+--fuente:	Courier New;
+
+}
+body {
+ font-family: var(--fuente);
+ color: var(--color-texto);
+ background-color: var(--color-fondo);
+ font-size: 16px;
+ line-height: 1.6;
+}
+
+h1 {
+ font-size: 2rem;
+ color: var(--color-primario);
+}
+h2 {
+ font-size: 1.5rem;
+ color: var(--color-primario);
+ margin-bottom: 12px;
+}
+h3 {
+ font-size: 1.15rem;
+ color: var(--color-texto);
+ margin-bottom: 8px;
+}
+a {
+ color: var(--color-primario);
+ text-decoration: none;
+}
+header {
+ background-color: var(--color-primario);
+ color: white;
+ padding: 24px 64px;
+ text-align: center;
+}
+header h1 {
+ color: white;
+ margin-bottom: 36px;
+}
+nav a {
+ color: var(--color-claro);
+ margin: 0 12px;
+ font-weight: bold;
+ padding: 4px 8px;
+}
+nav a:hover {
+ color: white;
+ border-bottom: 2px solid white;
+}
+main {
+ max-width: 800px;
+ margin: 0 auto;
+ padding: 32px 10px 32px 24px;
+}
+section {
+ margin-bottom: 40px;
+}
+article {
+ border: 1px solid var(--color-claro);
+ border-radius: 8px;
+ padding: 16px 20px;
+ margin-bottom: 16px;
+}
+footer {
+ background-color: var(--color-texto);
+ color: rgb(248, 247, 247);
+ text-align: center;
+ padding: 20px;
+ font-size: 0.875rem;
+}
+ul {
+ list-style: none;
+}
+li {
+ padding: 8px 0;
+ border-bottom: 1px solid var(--color-claro);
+}
+a {
+ transition: color 0.3s;
+}
